@@ -1,0 +1,62 @@
+Godot Engine v4.4.stable.official.4c311cbee - https://godotengine.org
+Vulkan 1.3.277 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce GTX 1650
+
+ERROR: res://lks/authorisation.tscn:150 - Parse Error: [ext_resource] referenced non-existent resource at: res://level_choice/level_choice.tscn.
+   at: _printerr (scene/resources/resource_format_text.cpp:39)
+ERROR: res://main_menu/main_menu.tscn:106 - Parse Error: [ext_resource] referenced non-existent resource at: res://level_choice/level_choice.tscn.
+   at: _printerr (scene/resources/resource_format_text.cpp:39)
+код не мешает
+ERROR: Node not found: "1 test box" (relative to "/root/first_level/отступ_на_1_пиксель_от_границы/TabContainer/description").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../отступ_на_1_пиксель_от_границы/VBoxContainer/Control/mes_teper_opisanie" (relative to "/root/first_level/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../Control/mes_opishem_patologiu" (relative to "/root/first_level/Start test").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../describtion/descr_title" (relative to "/root/first_level/Start test").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../Control/mes_ti_zakonchil" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../../../galochka_1" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../../../galochka_2" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../../../galochka_3" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../../../galochka_4" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../Next" (relative to "/root/first_level/1 test box").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "1 test box" (relative to "/root/first_level/1 test box").
+   at: get_node (scene/main/node.cpp:1877)
+Pause menu script loaded
+ESC pressed. Current pause state: false
+Can toggle pause: true
+New pause state: true
+ERROR: Node not found: "1 test box" (relative to "/root/first_level/отступ_на_1_пиксель_от_границы/TabContainer/description").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../отступ_на_1_пиксель_от_границы/VBoxContainer/Control/mes_teper_opisanie" (relative to "/root/first_level/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../Control/mes_opishem_patologiu" (relative to "/root/first_level/Start test").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../describtion/descr_title" (relative to "/root/first_level/Start test").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../Control/mes_ti_zakonchil" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../../../galochka_1" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../../../galochka_2" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../../../galochka_3" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../../../galochka_4" (relative to "/root/first_level/1 test box/finish").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../../../Next" (relative to "/root/first_level/1 test box").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "1 test box" (relative to "/root/first_level/1 test box").
+   at: get_node (scene/main/node.cpp:1877)
+Pause menu script loaded
+ESC pressed. Current pause state: false
+Can toggle pause: true
+New pause state: true
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2378)

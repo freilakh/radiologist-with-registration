@@ -1,34 +1,42 @@
 Godot Engine v4.4.stable.official.4c311cbee - https://godotengine.org
 Vulkan 1.3.277 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce GTX 1650
+ERROR: Condition "hr != ((HRESULT)0x00000000)" is true. Returning: ERR_CANT_OPEN
+   at: audio_device_init (drivers/wasapi/audio_driver_wasapi.cpp:283)
+ERROR: WASAPI: init_output_device error.
+   at: init (drivers/wasapi/audio_driver_wasapi.cpp:604)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+   at: initialize (servers/audio_server.cpp:246)
 
+ERROR: res://lks/authorisation.tscn:161 - Parse Error: [ext_resource] referenced non-existent resource at: res://level_choice/level_choice.tscn.
+   at: _printerr (scene/resources/resource_format_text.cpp:39)
+ERROR: res://main_menu/main_menu.tscn:114 - Parse Error: [ext_resource] referenced non-existent resource at: res://level_choice/level_choice.tscn.
+   at: _printerr (scene/resources/resource_format_text.cpp:39)
 код не мешает
-ERROR: Node not found: "TabContainer/ВВОДНЫЙ БЛОК/MarginContainer/1_case" (relative to "/root/main_menu/level_choice/MarginContainer/VBoxContainer/choiceTab").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "TabContainer/ВВОДНЫЙ БЛОК/MarginContainer/1_case" (relative to "/root/main_menu/authorisation/level_choice/MarginContainer/VBoxContainer/choiceTab").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "returning_password/VBoxContainer/back_reg" (relative to "/root/main_menu/authorisation").
-   at: get_node (scene/main/node.cpp:1877)
-Абсолютный путь к БД: C:/Users/Anna/AppData/Roaming/Godot/app_userdata/Radiologist_1.1/user.db
-открываю новую базу данныхC:/Users/Anna/AppData/Roaming/Godot/app_userdata/Radiologist_1.1/user.db
-Opened database successfully (C:/Users/Anna/AppData/Roaming/Godot/app_userdata/Radiologist_1.1/user.db)
-Результат открытия БД: true
-все ок
-Проверка существования пользователя...
-ERROR: Ошибка SQL запроса: not an error
-   at: push_error (core/variant/variant_utility.cpp:1098)
-Результат user_exists(): false
-ERROR:  --> SQL error: near "group": syntax error
-   at: query_with_bindings (src\gdsqlite.cpp:234)
-создала таблицу
-ERROR: Ошибка SQL запроса: not an error
-   at: push_error (core/variant/variant_utility.cpp:1098)
-нет пользователя
-Closed database (C:/Users/Anna/AppData/Roaming/Godot/app_userdata/Radiologist_1.1/user.db)
-ERROR: Node not found: "TabContainer/ВВОДНЫЙ БЛОК/MarginContainer/1_case" (relative to "/root/level_choice/MarginContainer/VBoxContainer/choiceTab").
-   at: get_node (scene/main/node.cpp:1877)
 ERROR: Node not found: "1 test box" (relative to "/root/first_level/отступ_на_1_пиксель_от_границы/TabContainer/description").
    at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../отступ_на_1_пиксель_от_границы/VBoxContainer/Control/mes_teper_opisanie" (relative to "/root/first_level/check_draw").
+ERROR: Node not found: "../correct or mine" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../Start test" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../отступ_на_1_пиксель_от_границы/meduza/mes_pravilno" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../отступ_на_1_пиксель_от_границы/meduza/mes_poprobui_escho" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../отступ_на_1_пиксель_от_границы/meduza/mes_pokazat_otvet" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../отступ_на_1_пиксель_от_границы/VBoxContainer/Control/mes_teper_opisanie" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../describtion" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../patient" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../1 test box" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../pause_menu" (relative to "/root/first_level/CanvasLayer/check_draw").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../check_draw" (relative to "/root/first_level/correct or mine").
+   at: get_node (scene/main/node.cpp:1877)
+ERROR: Node not found: "../clear_draw" (relative to "/root/first_level/correct or mine").
    at: get_node (scene/main/node.cpp:1877)
 ERROR: Node not found: "../../../Control/mes_opishem_patologiu" (relative to "/root/first_level/Start test").
    at: get_node (scene/main/node.cpp:1877)
@@ -48,50 +56,7 @@ ERROR: Node not found: "../../../Next" (relative to "/root/first_level/1 test bo
    at: get_node (scene/main/node.cpp:1877)
 ERROR: Node not found: "1 test box" (relative to "/root/first_level/1 test box").
    at: get_node (scene/main/node.cpp:1877)
-Pause menu script loaded
-it works!!
-ESC pressed. Current pause state: false
-Can toggle pause: true
-New pause state: true
-ERROR: Node not found: "1 test box" (relative to "/root/first_level/отступ_на_1_пиксель_от_границы/TabContainer/description").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../отступ_на_1_пиксель_от_границы/VBoxContainer/Control/mes_teper_opisanie" (relative to "/root/first_level/check_draw").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../../../Control/mes_opishem_patologiu" (relative to "/root/first_level/Start test").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../describtion/descr_title" (relative to "/root/first_level/Start test").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../../../Control/mes_ti_zakonchil" (relative to "/root/first_level/1 test box/finish").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../../../../../galochka_1" (relative to "/root/first_level/1 test box/finish").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../../../../../galochka_2" (relative to "/root/first_level/1 test box/finish").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../../../../../galochka_3" (relative to "/root/first_level/1 test box/finish").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../../../../../galochka_4" (relative to "/root/first_level/1 test box/finish").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "../../../Next" (relative to "/root/first_level/1 test box").
-   at: get_node (scene/main/node.cpp:1877)
-ERROR: Node not found: "1 test box" (relative to "/root/first_level/1 test box").
+ERROR: Node not found: "TabContainer/ВВОДНЫЙ БЛОК/MarginContainer/1_case" (relative to "/root/first_level/pause_menu/PauseMenu/level_choice/MarginContainer/VBoxContainer/choiceTab").
    at: get_node (scene/main/node.cpp:1877)
 Pause menu script loaded
-it works!!
-it works!!
-ESC pressed. Current pause state: false
-Can toggle pause: true
-New pause state: true
-ERROR: 1 shaders of type CanvasShaderRD were never freed
-   at: ~ShaderRD (servers/rendering/renderer_rd/shader_rd.cpp:899)
-ERROR: 1 RID allocations of type 'N10RendererRD15MaterialStorage8MaterialE' were leaked at exit.
-ERROR: 1 RID allocations of type 'N10RendererRD15MaterialStorage6ShaderE' were leaked at exit.
-ERROR: 28 RID allocations of type 'N10RendererRD14TextureStorage7TextureE' were leaked at exit.
-WARNING: 2 RIDs of type "UniformBuffer" were leaked.
-   at: _free_rids (servers/rendering/rendering_device.cpp:6917)
-WARNING: 51 RIDs of type "Texture" were leaked.
-   at: finalize (servers/rendering/rendering_device.cpp:7128)
-ERROR: 1 RID allocations of type 'PN18TextServerAdvanced12FontAdvancedE' were leaked at exit.
-WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
-   at: cleanup (core/object/object.cpp:2378)
-ERROR: 83 resources still in use at exit (run with --verbose for details).
-   at: clear (core/io/resource.cpp:614)
+Неверно!
